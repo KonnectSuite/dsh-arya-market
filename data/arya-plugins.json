@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:50:51.215Z",
+  "updated": "2026-11-28T23:49:19.202Z",
   "count": 7,
   "categories": {
     "arya": {
@@ -21,6 +21,11 @@
       "install": "",
       "arya": true,
       "releases": [
+        {
+          "version": "0.25.4",
+          "tarball": "https://registry.npmjs.org/@aryacode/dsh-local-llm/-/dsh-local-llm-0.25.4.tgz",
+          "sha256": "88ac3dd80e792e11479c21ba3a9b34eb6ef34c0236148ae9243e124b944ee2cd"
+        },
         {
           "version": "0.25.3",
           "tarball": "https://registry.npmjs.org/@aryacode/dsh-local-llm/-/dsh-local-llm-0.25.3.tgz",
@@ -321,8 +326,8 @@
           "sha256": "9aa375ac6858d116b38847faf0e862787c683156a32c50048bbb9ea19275d740"
         }
       ],
-      "version": "0.25.3",
-      "tarball": "https://registry.npmjs.org/@aryacode/dsh-local-llm/-/dsh-local-llm-0.25.3.tgz"
+      "version": "0.25.4",
+      "tarball": "https://registry.npmjs.org/@aryacode/dsh-local-llm/-/dsh-local-llm-0.25.4.tgz"
     },
     {
       "name": "@aryacode/dsh-engineering",
