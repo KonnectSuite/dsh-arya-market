@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:49:19.202Z",
+  "updated": "2026-11-29T06:45:49.136Z",
   "count": 7,
   "categories": {
     "arya": {
@@ -1336,6 +1336,11 @@
       "arya": true,
       "releases": [
         {
+          "version": "1.0.17",
+          "tarball": "https://registry.npmjs.org/@aryacode/dsh-plugin-arya-computer-use/-/dsh-plugin-arya-computer-use-1.0.17.tgz",
+          "sha256": "6dc115bfac394b11a72bc355b6f727cde4fc0e303c50b9eb86d93c43ffb4677a"
+        },
+        {
           "version": "1.0.16",
           "tarball": "https://registry.npmjs.org/@aryacode/dsh-plugin-arya-computer-use/-/dsh-plugin-arya-computer-use-1.0.16.tgz",
           "sha256": "788f7998c0d730cae8f362f9c1074aa8861ba94774d8a80ae80be80633b6288a"
@@ -1407,8 +1412,8 @@
           "releasedAt": "2026-11-07T23:39:12.199Z"
         }
       ],
-      "version": "1.0.16",
-      "tarball": "https://registry.npmjs.org/@aryacode/dsh-plugin-arya-computer-use/-/dsh-plugin-arya-computer-use-1.0.16.tgz"
+      "version": "1.0.17",
+      "tarball": "https://registry.npmjs.org/@aryacode/dsh-plugin-arya-computer-use/-/dsh-plugin-arya-computer-use-1.0.17.tgz"
     },
     {
       "name": "@aryacode/dsh-arya-image-gen",
