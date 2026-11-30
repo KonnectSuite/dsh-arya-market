@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:52:55.582Z",
+  "updated": "2026-11-30T22:56:43.932Z",
   "count": 7,
   "categories": {
     "arya": {
@@ -343,6 +343,11 @@
       "arya": true,
       "releases": [
         {
+          "version": "0.108.1",
+          "tarball": "https://registry.npmjs.org/@aryacode/dsh-engineering/-/dsh-engineering-0.108.1.tgz",
+          "sha256": "40e5178e65b824edb88435246687923cacb5e557fcbf08165fa6044f7a73a16e"
+        },
+        {
           "version": "0.108.0",
           "tarball": "https://registry.npmjs.org/@aryacode/dsh-engineering/-/dsh-engineering-0.108.0.tgz",
           "sha256": "d9ad96aa180dedbe6e68df936961e08a324b91d75b76a39edb17cfa9bec4dfe5"
@@ -606,8 +611,8 @@
           "sha256": "3bd61d68f935583cbe42bd702459d9b7c86a0838ea01c46b9263d8f9170c00d9"
         }
       ],
-      "version": "0.108.0",
-      "tarball": "https://registry.npmjs.org/@aryacode/dsh-engineering/-/dsh-engineering-0.108.0.tgz"
+      "version": "0.108.1",
+      "tarball": "https://registry.npmjs.org/@aryacode/dsh-engineering/-/dsh-engineering-0.108.1.tgz"
     },
     {
       "name": "@aryacode/dsh-aryacode-polish",
